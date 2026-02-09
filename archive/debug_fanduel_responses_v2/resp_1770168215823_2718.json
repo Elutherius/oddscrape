@@ -1,0 +1,7060 @@
+[
+  {
+    "eventId": 35209605,
+    "basketballDetails": {
+      "currentPeriod": 2,
+      "home": {
+        "pointsPerPeriod": [
+          32,
+          37
+        ],
+        "score": 69
+      },
+      "away": {
+        "pointsPerPeriod": [
+          27,
+          23
+        ],
+        "score": 50
+      },
+      "periodRemainingTimeMilliseconds": 0,
+      "period": "HT"
+    },
+    "mediaTypes": [
+      "MATCH_STATS",
+      "DATA_VISUALIZATION",
+      "VISUALIZATION"
+    ],
+    "technicalInfo": {
+      "provider": "RAMP"
+    },
+    "modelType": "Basketball",
+    "playerProps": {
+      "734.155075662": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155075670": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155075678": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155075669": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155075677": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155075684": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155075682": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155075683": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155075688": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155075571": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155075689": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155075568": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155075690": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155075570": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155075691": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155075574": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155075681": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155075685": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155075566": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155075686": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155075572": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155075693": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155075565": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155075567": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155075579": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155075577": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155132693": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155075581": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155075695": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155132692": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155075697": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155075569": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155132691": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155075698": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155075586": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155132699": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155075692": {
+        "type": "MARKET",
+        "current": 24
+      },
+      "734.155132696": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155132695": {
+        "type": "MARKET",
+        "current": 19
+      },
+      "734.155075593": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155075622": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155075589": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155075582": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155132679": {
+        "type": "MARKET",
+        "current": 19
+      },
+      "734.155132683": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155132685": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155132674": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155075588": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155132688": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155132686": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155075595": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155075594": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155075592": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155132636": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155132634": {
+        "type": "MARKET",
+        "current": 11
+      },
+      "734.155132633": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155132637": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155132642": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155132643": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155132640": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155132641": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155075607": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155075606": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155075604": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155075603": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155132630": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155132619": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155132622": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155132635": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155075602": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155075600": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155132631": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155075618": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155075617": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155075610": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155075611": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155075627": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155132616": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155112769": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155075648": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155132628": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155075646": {
+        "type": "MARKET",
+        "current": 24
+      },
+      "734.155075615": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155132621": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155132626": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155075650": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155075616": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155075626": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155075623": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155112773": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155112772": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155112771": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155112770": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155112774": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155075651": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155132608": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155132610": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155132609": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155075628": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155075639": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155075641": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155075625": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155075631": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155075614": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155075613": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155075636": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155130388": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155075661": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155075640": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155130390": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155075638": {
+        "type": "MARKET",
+        "current": 19
+      },
+      "734.155075657": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155075644": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155075642": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155075621": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155075660": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155132649": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155132646": {
+        "type": "MARKET",
+        "current": 24
+      },
+      "734.155132644": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155132655": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155132652": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155132651": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155175233": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155175225": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155175234": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155175230": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155175232": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155132345": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155132344": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155112179": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155112178": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155112183": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155112182": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155112186": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155132673": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155132671": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155132669": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155132670": {
+        "type": "MARKET",
+        "current": 24
+      },
+      "734.155132681": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155132675": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155132682": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155132661": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155132660": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155132658": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155132667": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155132665": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155075654": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155075655": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155112191": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155075658": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155112188": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155112189": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155112184": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155075649": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155075680": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155112192": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155075679": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155132657": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155132653": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155132656": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155075664": {
+        "type": "MARKET",
+        "current": 11
+      },
+      "734.155075675": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155075656": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155075665": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155075663": {
+        "type": "MARKET",
+        "current": 19
+      },
+      "734.155075672": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155075668": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155112181": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155132647": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155075584": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155075587": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155075624": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155075643": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155075674": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155075597": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      }
+    },
+    "selections": {
+      "8981388": {
+        "points": 3,
+        "rebounds": 5,
+        "three_points_made": 0,
+        "assists": 1,
+        "steals": 0
+      },
+      "9156932": {
+        "three_points_made": 1,
+        "points": 6,
+        "rebounds": 0
+      },
+      "10174794": {
+        "points": 3,
+        "rebounds": 5
+      },
+      "11339195": {
+        "three_points_made": 2,
+        "points": 14,
+        "rebounds": 0,
+        "assists": 5,
+        "steals": 0
+      },
+      "11495231": {
+        "points": 7,
+        "rebounds": 8,
+        "three_points_made": 0,
+        "assists": 1,
+        "steals": 2,
+        "blocks": 0
+      },
+      "22018300": {
+        "points": 10,
+        "rebounds": 2,
+        "assists": 0
+      },
+      "26733620": {
+        "three_points_made": 4,
+        "points": 14,
+        "assists": 1,
+        "rebounds": 2
+      },
+      "26799207": {
+        "points": 9,
+        "rebounds": 3,
+        "blocks": 0
+      },
+      "36981570": {
+        "points": 17,
+        "rebounds": 0,
+        "three_points_made": 2,
+        "assists": 7,
+        "steals": 0
+      },
+      "41472505": {
+        "points": 9,
+        "rebounds": 8,
+        "assists": 0,
+        "steals": 0,
+        "blocks": 0
+      },
+      "42683087": {
+        "points": 2,
+        "rebounds": 0
+      },
+      "43222205": {
+        "points": 0,
+        "assists": 0,
+        "rebounds": 1
+      },
+      "51589520": {
+        "points": 8,
+        "rebounds": 4,
+        "assists": 3,
+        "steals": 2
+      },
+      "54472240": {
+        "points": 2,
+        "rebounds": 1,
+        "three_points_made": 0,
+        "assists": 0,
+        "steals": 0,
+        "blocks": 0
+      }
+    }
+  },
+  {
+    "eventId": 35209607,
+    "basketballDetails": {
+      "currentPeriod": 3,
+      "home": {
+        "pointsPerPeriod": [
+          32,
+          24,
+          11
+        ],
+        "score": 67
+      },
+      "away": {
+        "pointsPerPeriod": [
+          25,
+          31,
+          9
+        ],
+        "score": 65
+      },
+      "periodRemainingTimeMilliseconds": 527000,
+      "period": "Q3"
+    },
+    "mediaTypes": [
+      "MATCH_STATS",
+      "DATA_VISUALIZATION",
+      "VISUALIZATION"
+    ],
+    "technicalInfo": {
+      "provider": "RAMP"
+    },
+    "modelType": "Basketball",
+    "playerProps": {
+      "734.155092163": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155092162": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155092160": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155092149": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155092157": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155092158": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155092166": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155157047": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155092164": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155092165": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155157048": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155157056": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155157050": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155157055": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155092156": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155176597": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155176598": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155092169": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155092167": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155109519": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155109517": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155109518": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155109514": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155176593": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155176591": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155176592": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155176594": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155176596": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155109510": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155109507": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155109511": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155109509": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155156560": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155156561": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155156557": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155156558": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155092131": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155092129": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155092128": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155092126": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155092152": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155092144": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155092148": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155092147": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155092151": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155092145": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155092139": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155092141": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155092143": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155092138": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155092137": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155092142": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155092146": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155092132": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155092135": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155092136": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155092682": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155092681": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155092680": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155170548": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155170547": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155092664": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155092663": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155092662": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155133270": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155092581": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155092580": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155092579": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155092577": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155092576": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155092578": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155092575": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155133258": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155133256": {
+        "type": "MARKET",
+        "current": 25
+      },
+      "734.155133265": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155133261": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155176193": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155176194": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155092600": {
+        "type": "MARKET",
+        "current": 21
+      },
+      "734.155092598": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155092597": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155092599": {
+        "type": "MARKET",
+        "current": 25
+      },
+      "734.155092596": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155092594": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155133193": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155133190": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155133187": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155176416": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155176173": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155176414": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155176174": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155176406": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155092611": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155092608": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155092609": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155092610": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155176419": {
+        "type": "MARKET",
+        "current": 11
+      },
+      "734.155092635": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155092639": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155173116": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155092637": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155173117": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155092638": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155092636": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155173119": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155092634": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155176404": {
+        "type": "MARKET",
+        "current": 11
+      },
+      "734.155092633": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155133235": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155133229": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155109867": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173342": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173340": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173344": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173345": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173343": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155133236": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155133243": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155133244": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155133234": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155173339": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173338": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155133231": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155133223": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155133230": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155133221": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155133226": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155133225": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155133215": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155133209": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155133214": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155133211": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155133205": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155133197": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155133194": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155133207": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155133201": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155176548": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155176552": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155176550": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155176554": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155176551": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155176555": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155176553": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155156331": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155156330": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155157059": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155156328": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155157053": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155156334": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155157058": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155156329": {
+        "type": "MARKET",
+        "current": 20
+      },
+      "734.155157057": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155156336": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155157061": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155133251": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155157060": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155156340": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155156339": {
+        "type": "MARKET",
+        "current": 20
+      },
+      "734.155156333": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155156338": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155156335": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155092373": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155133239": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155092369": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155092372": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155092371": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155092370": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155092368": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155092367": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155133248": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155133247": {
+        "type": "MARKET",
+        "current": 21
+      },
+      "734.155133245": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155177556": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155177558": {
+        "type": "MARKET",
+        "current": 11
+      },
+      "734.155177559": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155177557": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155177560": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155177561": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155177550": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155177549": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155177553": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155177555": {
+        "type": "MARKET",
+        "current": 11
+      },
+      "734.155177554": {
+        "type": "MARKET",
+        "current": 11
+      },
+      "734.155177552": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155177491": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155177492": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155176728": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155176734": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155092130": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155092595": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155156332": {
+        "type": "MARKET",
+        "current": 3
+      }
+    },
+    "selections": {
+      "8943949": {
+        "points": 0,
+        "assists": 0,
+        "rebounds": 0
+      },
+      "13323011": {
+        "points": 12,
+        "three_points_made": 1,
+        "rebounds": 1,
+        "assists": 1,
+        "steals": 0,
+        "blocks": 0
+      },
+      "26969957": {
+        "points": 10,
+        "three_points_made": 2,
+        "rebounds": 5,
+        "assists": 2,
+        "blocks": 0
+      },
+      "36981569": {
+        "points": 5,
+        "rebounds": 5,
+        "assists": 1
+      },
+      "50184526": {
+        "points": 6,
+        "assists": 5,
+        "three_points_made": 2,
+        "rebounds": 5
+      },
+      "50344413": {
+        "points": 8,
+        "assists": 4,
+        "three_points_made": 0,
+        "rebounds": 13
+      },
+      "50474454": {
+        "assists": 3,
+        "points": 14,
+        "three_points_made": 1,
+        "rebounds": 3
+      },
+      "50495215": {
+        "points": 9,
+        "assists": 4,
+        "three_points_made": 1,
+        "rebounds": 1
+      },
+      "53240951": {
+        "points": 3,
+        "assists": 1,
+        "three_points_made": 1,
+        "rebounds": 1
+      },
+      "58130172": {
+        "points": 6,
+        "three_points_made": 0,
+        "rebounds": 3
+      },
+      "58130182": {
+        "points": 6,
+        "assists": 7,
+        "three_points_made": 0,
+        "steals": 0,
+        "rebounds": 2
+      },
+      "65219719": {
+        "points": 9,
+        "three_points_made": 1,
+        "rebounds": 4,
+        "assists": 2
+      },
+      "76684416": {
+        "points": 14,
+        "three_points_made": 2,
+        "assists": 1,
+        "steals": 1,
+        "rebounds": 2
+      }
+    }
+  },
+  {
+    "eventId": 35209611,
+    "basketballDetails": {
+      "currentPeriod": 2,
+      "home": {
+        "pointsPerPeriod": [
+          22,
+          23
+        ],
+        "score": 45
+      },
+      "away": {
+        "pointsPerPeriod": [
+          38,
+          34
+        ],
+        "score": 72
+      },
+      "periodRemainingTimeMilliseconds": 0,
+      "period": "HT"
+    },
+    "mediaTypes": [
+      "MATCH_STATS",
+      "DATA_VISUALIZATION",
+      "VISUALIZATION"
+    ],
+    "technicalInfo": {
+      "provider": "RAMP"
+    },
+    "modelType": "Basketball",
+    "playerProps": {
+      "734.155090342": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155085849": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155090341": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155085847": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155085854": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155085850": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155090347": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155085848": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155085852": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155090346": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155090345": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155085856": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155085836": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155085835": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155085837": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155085839": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155110820": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155085844": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155110824": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155089668": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155089667": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155110826": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155110833": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155110823": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155110830": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155110827": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155110832": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155110829": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155089670": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155110835": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155110834": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155148680": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155148682": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155148688": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155148678": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155148681": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155148689": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155148685": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155148677": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155148684": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155148690": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155148686": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155148691": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155148695": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155148703": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155148701": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155148700": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155148699": {
+        "type": "MARKET",
+        "current": 11
+      },
+      "734.155148704": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155148702": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155148696": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155148711": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155148710": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155148706": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155148715": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155148709": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155148716": {
+        "type": "MARKET",
+        "current": 24
+      },
+      "734.155148712": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155148708": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155148718": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155090480": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155090484": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155148654": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155148661": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155148662": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155148652": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155148660": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155148665": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155148666": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155148664": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155148669": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155148667": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155148674": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155148675": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155148668": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155148670": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155148672": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155148673": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155090485": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155148644": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155148643": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155148645": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155148641": {
+        "type": "MARKET",
+        "current": 23
+      },
+      "734.155148647": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155148655": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155148651": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155148653": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155148650": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155154169": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155154170": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155154167": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155154168": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155085868": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155085864": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155085870": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155085871": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155085865": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155085872": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155148638": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155085862": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155148637": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155085858": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155148639": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155085861": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155085845": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155148635": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155148642": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155148649": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155148640": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155085859": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155085881": {
+        "type": "MARKET",
+        "current": 11
+      },
+      "734.155085885": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155085883": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155085886": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155085887": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155085888": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155085892": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155085893": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155111091": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155111089": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155111092": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155085875": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155085877": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155085866": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155085890": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155085878": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155085879": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155085880": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155085882": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155090400": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155090401": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155090398": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155090399": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155090396": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155090397": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155085902": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155085907": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155085906": {
+        "type": "MARKET",
+        "current": 23
+      },
+      "734.155085909": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155085910": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155085908": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155085905": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155085914": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155085911": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155085895": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155090395": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155085894": {
+        "type": "MARKET",
+        "current": 24
+      },
+      "734.155090394": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155085903": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155085897": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155085900": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155085901": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155085899": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155154148": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155154147": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155154146": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155154149": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155085826": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155085824": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155085828": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155085829": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155085830": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155085827": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155085833": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155085832": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155085822": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155085831": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155085816": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155085817": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155085825": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155085819": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155085821": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155085904": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155089669": {
+        "type": "MARKET",
+        "current": 3
+      }
+    },
+    "selections": {
+      "9418603": {
+        "three_points_made": 1,
+        "rebounds": 1,
+        "points": 7,
+        "steals": 0,
+        "assists": 1
+      },
+      "9542187": {
+        "three_points_made": 1,
+        "rebounds": 7,
+        "points": 16,
+        "steals": 1,
+        "assists": 1
+      },
+      "16012686": {
+        "three_points_made": 3,
+        "rebounds": 1,
+        "points": 15,
+        "blocks": 1,
+        "steals": 1,
+        "assists": 0
+      },
+      "16421595": {
+        "three_points_made": 1,
+        "rebounds": 6,
+        "points": 4,
+        "steals": 0,
+        "assists": 6
+      },
+      "18970813": {
+        "three_points_made": 2,
+        "rebounds": 3,
+        "points": 12,
+        "blocks": 2,
+        "steals": 0,
+        "assists": 1
+      },
+      "21304450": {
+        "three_points_made": 3,
+        "points": 9,
+        "rebounds": 0
+      },
+      "21359550": {
+        "three_points_made": 0,
+        "rebounds": 1,
+        "points": 8,
+        "steals": 1,
+        "assists": 3
+      },
+      "22833501": {
+        "points": 4
+      },
+      "38396679": {
+        "rebounds": 1,
+        "points": 0
+      },
+      "43525637": {
+        "three_points_made": 1,
+        "points": 3,
+        "assists": 3
+      },
+      "56768417": {
+        "rebounds": 2,
+        "points": 3,
+        "blocks": 0,
+        "steals": 0,
+        "assists": 0
+      },
+      "56874292": {
+        "three_points_made": 1,
+        "rebounds": 7,
+        "points": 7,
+        "blocks": 0,
+        "steals": 2,
+        "assists": 3
+      },
+      "65507284": {
+        "three_points_made": 0,
+        "rebounds": 2,
+        "points": 2,
+        "blocks": 0,
+        "steals": 0,
+        "assists": 1
+      },
+      "76379833": {
+        "three_points_made": 0,
+        "points": 6
+      }
+    }
+  },
+  {
+    "eventId": 35209624,
+    "basketballDetails": {
+      "currentPeriod": 2,
+      "home": {
+        "pointsPerPeriod": [
+          23,
+          6
+        ],
+        "score": 29
+      },
+      "away": {
+        "pointsPerPeriod": [
+          45,
+          12
+        ],
+        "score": 57
+      },
+      "periodRemainingTimeMilliseconds": 498000,
+      "period": "Q2"
+    },
+    "mediaTypes": [
+      "MATCH_STATS",
+      "DATA_VISUALIZATION",
+      "VISUALIZATION"
+    ],
+    "technicalInfo": {
+      "provider": "RAMP"
+    },
+    "modelType": "Basketball",
+    "playerProps": {
+      "734.155076655": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155076654": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155076661": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155076657": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155076653": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155076652": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155076659": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155076660": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155076663": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155076662": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155076664": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155076665": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155088053": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155088051": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155088054": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155088055": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155113024": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155113027": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155113025": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155076701": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155076707": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155076702": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155076711": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155076709": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155076712": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155076708": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155076706": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155076710": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155076713": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155076704": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155076703": {
+        "type": "MARKET",
+        "current": 11
+      },
+      "734.155076705": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155113016": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155113015": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155113022": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155113019": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155076716": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155076714": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155076715": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155113014": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155076740": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155076739": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155076738": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155165352": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155148727": {
+        "type": "MARKET",
+        "current": 11
+      },
+      "734.155148733": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155148726": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155148723": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155148728": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155148729": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155148721": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155148732": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155148730": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155148731": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155148736": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155148739": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155148738": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155148750": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155148747": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155148753": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155148749": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155148757": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155148754": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155089291": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155089286": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155089292": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155089290": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155089285": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155089288": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155089287": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155089289": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155088056": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155088050": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155088052": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155089309": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155165358": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155089302": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155089308": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155089305": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155088081": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155088080": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155088079": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155088078": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155076767": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155076766": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155076768": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155076796": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155076795": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155076794": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155113139": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155113137": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155113134": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155148799": {
+        "type": "MARKET",
+        "current": 21
+      },
+      "734.155148801": {
+        "type": "MARKET",
+        "current": 18
+      },
+      "734.155148803": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155076622": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155076621": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155076624": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155076633": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155076634": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155076637": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155076629": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155076623": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155076626": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155076628": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155076625": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155076627": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155076643": {
+        "type": "MARKET",
+        "current": 18
+      },
+      "734.155076635": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155076640": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155076641": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155076638": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155076636": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155076647": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155076631": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155173502": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155076639": {
+        "type": "MARKET",
+        "current": 21
+      },
+      "734.155148764": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155148752": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155076656": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155076651": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155148759": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155148765": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155148768": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155148755": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155148762": {
+        "type": "MARKET",
+        "current": 17
+      },
+      "734.155148758": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155076649": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155076650": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155076658": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155076648": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155076646": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155076642": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155076644": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155148760": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155148767": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155148769": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155148776": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155148777": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155148774": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155148780": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155148766": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155148781": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155089650": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155089651": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155089648": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155173690": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155173691": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155173694": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155148786": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155148789": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155148794": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155148793": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155148791": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155148790": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155148797": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155176191": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155176192": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155089393": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155089391": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155089394": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155087975": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155087979": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155087980": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155087978": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155087976": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155087981": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155087977": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155087974": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155179851": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155179850": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155165354": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155165355": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155165351": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155165353": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155148779": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155180600": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155089392": {
+        "type": "MARKET",
+        "current": 0
+      }
+    },
+    "selections": {
+      "4551513": {
+        "assists": 4,
+        "rebounds": 1,
+        "points": 10,
+        "steals": 2,
+        "blocks": 0,
+        "three_points_made": 0
+      },
+      "8520908": {
+        "assists": 0,
+        "points": 2,
+        "steals": 1,
+        "three_points_made": 0,
+        "rebounds": 1
+      },
+      "18821276": {
+        "assists": 3,
+        "three_points_made": 3,
+        "rebounds": 4,
+        "points": 14,
+        "steals": 0
+      },
+      "18970805": {
+        "points": 4,
+        "rebounds": 3,
+        "blocks": 0,
+        "assists": 0
+      },
+      "18970808": {
+        "assists": 0,
+        "three_points_made": 0,
+        "rebounds": 3,
+        "points": 12,
+        "steals": 0
+      },
+      "23316215": {
+        "points": 3,
+        "three_points_made": 1,
+        "rebounds": 1
+      },
+      "26937829": {
+        "assists": 0,
+        "points": 0,
+        "rebounds": 0
+      },
+      "36981608": {
+        "points": 0,
+        "three_points_made": 0
+      },
+      "36981617": {
+        "assists": 0,
+        "points": 2,
+        "three_points_made": 0,
+        "rebounds": 0
+      },
+      "36981620": {
+        "assists": 0,
+        "points": 6,
+        "three_points_made": 0,
+        "rebounds": 1
+      },
+      "38215139": {
+        "points": 3,
+        "rebounds": 3
+      },
+      "42129621": {
+        "assists": 0,
+        "points": 6,
+        "rebounds": 4
+      },
+      "44207763": {
+        "assists": 1,
+        "points": 4,
+        "rebounds": 1,
+        "steals": 0,
+        "blocks": 0
+      },
+      "51021974": {
+        "points": 2,
+        "blocks": 0,
+        "three_points_made": 0,
+        "rebounds": 0
+      },
+      "77126761": {
+        "assists": 1,
+        "three_points_made": 1,
+        "points": 3,
+        "steals": 0,
+        "rebounds": 0
+      },
+      "85206875": {
+        "assists": 0,
+        "points": 0,
+        "three_points_made": 0
+      },
+      "90251250": {
+        "points": 6,
+        "steals": 0,
+        "three_points_made": 0,
+        "rebounds": 2
+      }
+    }
+  },
+  {
+    "eventId": 35209635,
+    "basketballDetails": {
+      "currentPeriod": 2,
+      "home": {
+        "pointsPerPeriod": [
+          23,
+          7
+        ],
+        "score": 30
+      },
+      "away": {
+        "pointsPerPeriod": [
+          33,
+          15
+        ],
+        "score": 48
+      },
+      "periodRemainingTimeMilliseconds": 459000,
+      "period": "Q2"
+    },
+    "mediaTypes": [
+      "MATCH_STATS",
+      "DATA_VISUALIZATION",
+      "VISUALIZATION"
+    ],
+    "technicalInfo": {
+      "provider": "RAMP"
+    },
+    "modelType": "Basketball",
+    "playerProps": {
+      "734.155160286": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155160281": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155160283": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155160253": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155160262": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155160257": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155160278": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155160277": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155160279": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155160280": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155160274": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155160272": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155160271": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155160275": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155160273": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155160259": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155160268": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155160267": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155160269": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155160261": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155160258": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155160266": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155160263": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155160265": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155089714": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155089712": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155089702": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155089951": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155089710": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155089954": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155089708": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155089952": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155089704": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155089953": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155089948": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155089711": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155089947": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155089707": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155089703": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155089949": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155173632": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173633": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173635": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173636": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173637": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155089692": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155089706": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155089698": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155089700": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155089699": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155089696": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155173848": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155173849": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173845": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173846": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155089740": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155089727": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155089732": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155089725": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155089729": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155173855": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155089730": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155173850": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155089724": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155173853": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155089723": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155173852": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155173854": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155089722": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155089719": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155089726": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155089720": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155089715": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155089718": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155089716": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155090847": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155090841": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155090844": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155089750": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155089746": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155089745": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155089747": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155089744": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155089748": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155090587": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155090589": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155090592": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155089737": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155090590": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155089738": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155090585": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155089739": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155089735": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155090586": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155089734": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155089731": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155089741": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155089733": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155173844": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173847": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155090848": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155090843": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155090845": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155090842": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155090846": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155176093": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155176092": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155176095": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155176090": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155176094": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173871": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155173873": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155173877": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155173872": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155173874": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155173876": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155173875": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155173859": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173856": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155173858": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155173441": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155173442": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155173446": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155173439": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155090392": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155090390": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155090393": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155090391": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155173453": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155173454": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155173449": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155173450": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155090450": {
+        "type": "MARKET",
+        "current": 11
+      },
+      "734.155089955": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155090452": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155090451": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155090453": {
+        "type": "MARKET",
+        "current": 16
+      },
+      "734.155160203": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155090884": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155090889": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155090890": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155090886": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155090888": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155090883": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155090887": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155090885": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155090456": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155090457": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155090454": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155090455": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155090718": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155090951": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155090953": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155090949": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155090950": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155090947": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155090948": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155160251": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155160254": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155160249": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155160256": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155160247": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155160255": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155160250": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155160248": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155160221": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155160222": {
+        "type": "MARKET",
+        "current": 11
+      },
+      "734.155160224": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155160223": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155160228": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155160217": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155160216": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155160206": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155160212": {
+        "type": "MARKET",
+        "current": 13
+      },
+      "734.155160209": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155160211": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155160213": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155160210": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155160205": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155160204": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155160243": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155160244": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155160245": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155160241": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155160236": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155160238": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155160239": {
+        "type": "MARKET",
+        "current": 14
+      },
+      "734.155160225": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155160232": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155160231": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155160237": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155160235": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155090312": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155090313": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155090310": {
+        "type": "MARKET",
+        "current": 10
+      },
+      "734.155090311": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155160227": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155090309": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155160229": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155090308": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155160230": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155090314": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155090316": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155090315": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155089697": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      }
+    },
+    "selections": {
+      "10780612": {
+        "rebounds": 3,
+        "three_points_made": 3,
+        "points": 11,
+        "assists": 2
+      },
+      "14388955": {
+        "rebounds": 3,
+        "three_points_made": 0,
+        "points": 4,
+        "steals": 1,
+        "assists": 0
+      },
+      "14921439": {
+        "rebounds": 2,
+        "three_points_made": 2,
+        "points": 6
+      },
+      "23316221": {
+        "rebounds": 1,
+        "three_points_made": 1,
+        "points": 7,
+        "assists": 2,
+        "steals": 1
+      },
+      "36981598": {
+        "rebounds": 3,
+        "three_points_made": 0,
+        "assists": 2,
+        "points": 0
+      },
+      "36981613": {
+        "rebounds": 0,
+        "assists": 4,
+        "three_points_made": 0,
+        "points": 4
+      },
+      "36981627": {
+        "rebounds": 4,
+        "three_points_made": 0,
+        "points": 9,
+        "assists": 1,
+        "steals": 0
+      },
+      "41472501": {
+        "rebounds": 5,
+        "points": 5,
+        "assists": 2
+      },
+      "42742708": {
+        "rebounds": 0,
+        "points": 0
+      },
+      "43430139": {
+        "rebounds": 0,
+        "points": 2,
+        "assists": 3,
+        "steals": 1
+      },
+      "45692876": {
+        "rebounds": 0,
+        "points": 0
+      },
+      "49763871": {
+        "rebounds": 3,
+        "points": 10,
+        "assists": 2,
+        "three_points_made": 0
+      },
+      "50931047": {
+        "rebounds": 0,
+        "assists": 1,
+        "points": 0
+      },
+      "53242887": {
+        "rebounds": 1,
+        "three_points_made": 1,
+        "points": 3,
+        "assists": 0
+      },
+      "69129509": {
+        "rebounds": 5,
+        "three_points_made": 1,
+        "points": 5
+      }
+    }
+  },
+  {
+    "eventId": 35209637,
+    "basketballDetails": {
+      "currentPeriod": 1,
+      "home": {
+        "pointsPerPeriod": [
+          12
+        ],
+        "score": 12
+      },
+      "away": {
+        "pointsPerPeriod": [
+          15
+        ],
+        "score": 15
+      },
+      "periodRemainingTimeMilliseconds": 384000,
+      "period": "Q1"
+    },
+    "mediaTypes": [
+      "MATCH_STATS",
+      "DATA_VISUALIZATION",
+      "VISUALIZATION"
+    ],
+    "technicalInfo": {
+      "provider": "RAMP"
+    },
+    "modelType": "Basketball",
+    "playerProps": {
+      "734.155072525": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155178055": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155178052": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155142847": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142849": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155142855": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142851": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142854": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142850": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142853": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155177977": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155177980": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155177978": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155177337": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155177335": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178192": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155117004": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155178179": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072972": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072978": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173925": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173921": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155177429": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155177430": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155177158": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155177159": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155117008": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155117005": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155117003": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155117006": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155142876": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142879": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142877": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155142874": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155142875": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142873": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155142867": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142870": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155142869": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142866": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155142863": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155142865": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142860": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155142861": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155142859": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155142852": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155142856": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155142864": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155142857": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142921": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155142916": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155142917": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155168616": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155142909": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142913": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155142911": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155142906": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142918": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142910": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155142908": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155142900": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155142898": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155142903": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142891": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142895": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155142896": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142892": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155142904": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155142897": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155142889": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155142887": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142901": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155142888": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155142885": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155142884": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142912": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155142894": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155142890": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155142886": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155142882": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155142878": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155142881": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155168612": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155177915": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155177916": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155177894": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155177893": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178073": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155072450": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155072454": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155072455": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155072451": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178076": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155173926": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155117148": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155117147": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155177297": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155177300": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155178163": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072903": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155072901": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072900": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155072898": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155072902": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155072899": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155116481": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155116482": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155116478": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155072905": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155072908": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155072909": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072912": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072904": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072916": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155072911": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072907": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072906": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072913": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072914": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155072915": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155072919": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155072918": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155072910": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155072917": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072924": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155072923": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155072921": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072920": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072927": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072925": {
+        "type": "MARKET",
+        "current": 12
+      },
+      "734.155072922": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155179633": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072928": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155072926": {
+        "type": "MARKET",
+        "current": 15
+      },
+      "734.155179632": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155179634": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072459": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155072449": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155072461": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155072465": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155072460": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155072458": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155072457": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155072464": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155072466": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155072472": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155072463": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155072468": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155072469": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072470": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155072471": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155072477": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155072475": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155072473": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155072480": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155072481": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155072476": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155072487": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155072483": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155072479": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155072478": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155072485": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155072484": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155072490": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155072491": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155072489": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155072482": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155142843": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072495": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155142845": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155072493": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155072486": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155142841": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155072494": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072502": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155072500": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155072497": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155072498": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155072496": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155072504": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155072503": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155072508": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155072506": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072505": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155072510": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072512": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155072511": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155072509": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155072514": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155072519": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155072516": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155072522": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155072523": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072513": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155179579": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155168687": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155072515": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155117009": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155178088": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155177331": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173922": {
+        "type": "MARKET",
+        "current": 0
+      }
+    },
+    "selections": {
+      "6318192": {
+        "rebounds": 0,
+        "steals": 0,
+        "three_points_made": 0,
+        "points": 0,
+        "assists": 0
+      },
+      "11339194": {
+        "points": 12,
+        "rebounds": 3,
+        "steals": 1,
+        "three_points_made": 2,
+        "assists": 0
+      },
+      "12858694": {
+        "rebounds": 0,
+        "points": 0
+      },
+      "21559329": {
+        "blocks": 0,
+        "rebounds": 0,
+        "steals": 0,
+        "three_points_made": 0,
+        "assists": 1,
+        "points": 0
+      },
+      "26799201": {
+        "rebounds": 0,
+        "steals": 0,
+        "three_points_made": 0,
+        "assists": 0,
+        "points": 0
+      },
+      "26799210": {
+        "rebounds": 2,
+        "steals": 0,
+        "three_points_made": 0,
+        "assists": 0,
+        "points": 2
+      },
+      "27149633": {
+        "rebounds": 0,
+        "three_points_made": 0,
+        "points": 0
+      },
+      "27465031": {
+        "blocks": 0,
+        "rebounds": 3,
+        "steals": 1,
+        "points": 2,
+        "assists": 0
+      },
+      "36981582": {
+        "rebounds": 2,
+        "steals": 0,
+        "three_points_made": 1,
+        "points": 3,
+        "assists": 0
+      },
+      "36981586": {
+        "blocks": 1,
+        "rebounds": 1,
+        "steals": 0,
+        "points": 0,
+        "assists": 1
+      },
+      "39377784": {
+        "rebounds": 1,
+        "steals": 0,
+        "points": 2,
+        "assists": 1
+      },
+      "42809657": {
+        "rebounds": 1,
+        "steals": 0,
+        "three_points_made": 0,
+        "points": 2,
+        "assists": 0
+      },
+      "43430137": {
+        "three_points_made": 0,
+        "points": 0,
+        "assists": 0
+      },
+      "43520530": {
+        "three_points_made": 0,
+        "points": 0,
+        "assists": 0
+      },
+      "49763867": {
+        "rebounds": 0,
+        "steals": 0,
+        "three_points_made": 0,
+        "points": 0
+      },
+      "75811215": {
+        "blocks": 0,
+        "points": 4,
+        "rebounds": 2,
+        "steals": 0,
+        "three_points_made": 0,
+        "assists": 1
+      },
+      "85206874": {
+        "rebounds": 0,
+        "steals": 0,
+        "three_points_made": 0,
+        "points": 0
+      }
+    }
+  },
+  {
+    "eventId": 35209638,
+    "basketballDetails": {
+      "currentPeriod": 1,
+      "home": {
+        "pointsPerPeriod": [
+          13
+        ],
+        "score": 13
+      },
+      "away": {
+        "pointsPerPeriod": [
+          11
+        ],
+        "score": 11
+      },
+      "periodRemainingTimeMilliseconds": 391000,
+      "period": "Q1"
+    },
+    "mediaTypes": [
+      "DATA_VISUALIZATION",
+      "VISUALIZATION",
+      "MATCH_STATS"
+    ],
+    "technicalInfo": {
+      "provider": "RAMP"
+    },
+    "modelType": "Basketball",
+    "playerProps": {
+      "734.155082251": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155082257": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155082255": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155082263": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155082264": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155082259": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155082262": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155082260": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155082286": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155082280": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155082278": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155117380": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155117379": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155117382": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155117381": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155117384": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155117383": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155082287": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155082289": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155082267": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155082282": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155082279": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155082274": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155082271": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155082270": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155082269": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155082277": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155082276": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155082281": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155082285": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155082303": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155082302": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155082300": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155082299": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155082304": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155082307": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155082305": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155082306": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155082268": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155082292": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155082294": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155174750": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155082291": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155082297": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155134620": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155134623": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155134622": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155134652": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155134646": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155134645": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155134647": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155134648": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155134649": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155134653": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155134641": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155134643": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155134633": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155134640": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155134638": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155134636": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155134639": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155134626": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155134624": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155134629": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155134630": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155170774": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155170783": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155170785": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155170784": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155170780": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155170782": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155170779": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155170781": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155170777": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155170786": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155171245": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155171243": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155171241": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155170772": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155170771": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155170775": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155171252": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155171251": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155118494": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155171227": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155134659": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155134657": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155134656": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155134696": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155134694": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155134685": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155134689": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155134683": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155134687": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155134692": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155134670": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155134671": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155134677": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155134679": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155134673": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155134686": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155082185": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155082184": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155082191": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155082190": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155134665": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155134667": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155134661": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155134668": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155134663": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155134664": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155134666": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155134672": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155134669": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155082206": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155082217": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155082198": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155082212": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155082201": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155082202": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155082194": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155082210": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155082192": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155082187": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155082207": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155082205": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155082195": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155082197": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155082221": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155082223": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155082231": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155082226": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155082233": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155082228": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155082230": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155082232": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155082209": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155118382": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155118383": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155118380": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155118385": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155118384": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155082213": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155082219": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155082216": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155082215": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155082218": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155134544": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155082236": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155082250": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155082248": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155082238": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155082256": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155082246": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155082254": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155082249": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155082253": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155082229": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155082245": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155082240": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155082237": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155082244": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155082242": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155082234": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173972": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173974": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173975": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173976": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173979": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173977": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155173978": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155174186": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155174189": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155117607": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155117608": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155082183": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155134502": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155134541": {
+        "type": "MARKET",
+        "current": 0
+      }
+    },
+    "selections": {
+      "9878469": {
+        "points": 2,
+        "rebounds": 2,
+        "steals": 0,
+        "assists": 0,
+        "three_points_made": 0,
+        "blocks": 0
+      },
+      "14921444": {
+        "points": 6,
+        "rebounds": 1,
+        "assists": 0,
+        "three_points_made": 0
+      },
+      "23316206": {
+        "points": 0,
+        "rebounds": 1,
+        "steals": 0,
+        "three_points_made": 0,
+        "assists": 1
+      },
+      "26799196": {
+        "points": 6,
+        "rebounds": 3,
+        "steals": 0,
+        "three_points_made": 2,
+        "assists": 0
+      },
+      "26799209": {
+        "points": 0,
+        "assists": 0,
+        "three_points_made": 0,
+        "rebounds": 0
+      },
+      "27004420": {
+        "points": 0,
+        "three_points_made": 0
+      },
+      "27594044": {
+        "points": 0,
+        "rebounds": 0,
+        "assists": 0,
+        "three_points_made": 0
+      },
+      "36740040": {
+        "points": 0,
+        "rebounds": 0,
+        "three_points_made": 0
+      },
+      "36740042": {
+        "points": 5,
+        "rebounds": 1,
+        "assists": 0,
+        "three_points_made": 1
+      },
+      "42687287": {
+        "points": 0,
+        "rebounds": 0,
+        "assists": 0
+      },
+      "54517608": {
+        "points": 3,
+        "three_points_made": 1,
+        "assists": 0,
+        "rebounds": 1
+      },
+      "69129507": {
+        "points": 0,
+        "rebounds": 1,
+        "assists": 0,
+        "three_points_made": 0,
+        "blocks": 0
+      },
+      "81651006": {
+        "points": 0,
+        "rebounds": 1,
+        "assists": 1,
+        "steals": 0,
+        "three_points_made": 0
+      }
+    }
+  },
+  {
+    "eventId": 35209639,
+    "basketballDetails": {
+      "currentPeriod": 1,
+      "home": {
+        "pointsPerPeriod": [
+          17
+        ],
+        "score": 17
+      },
+      "away": {
+        "pointsPerPeriod": [
+          8
+        ],
+        "score": 8
+      },
+      "periodRemainingTimeMilliseconds": 389000,
+      "period": "Q1"
+    },
+    "mediaTypes": [
+      "MATCH_STATS",
+      "DATA_VISUALIZATION",
+      "VISUALIZATION"
+    ],
+    "technicalInfo": {
+      "provider": "RAMP"
+    },
+    "modelType": "Basketball",
+    "playerProps": {
+      "734.155080317": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155080320": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155080321": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155080318": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155177565": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155177567": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155080323": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155080326": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155080327": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155080329": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155080328": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155080319": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155080315": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155080324": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155080322": {
+        "type": "SELECTION",
+        "dataFrom": "blocks"
+      },
+      "734.155080316": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155177566": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155080975": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155080978": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155080980": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155080982": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155180066": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155180067": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155180064": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155180065": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155180063": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155180060": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155080979": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155080981": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155080976": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155080983": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155180056": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155180059": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155116123": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155116121": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155116120": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155081909": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155081914": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155081910": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155081913": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155081916": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155116128": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155116125": {
+        "type": "SELECTION",
+        "dataFrom": "steals"
+      },
+      "734.155116126": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178269": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155081911": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155081915": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155081912": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155079553": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155079526": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155079522": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155079518": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155079516": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155081947": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155081948": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155081949": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155081708": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155081709": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155081710": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155081715": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155081713": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155081714": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155079528": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155079534": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155079533": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155079536": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155079524": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155079523": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155079527": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155079551": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155079521": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155080607": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155079544": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155079539": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155079537": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155079532": {
+        "type": "MARKET",
+        "current": 11
+      },
+      "734.155079530": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155079535": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155079552": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155079550": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155079548": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155079547": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155079546": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155079540": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155079531": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155079545": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155081712": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155081711": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155081532": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155081536": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155081534": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155081531": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155081535": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155081538": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155081537": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155081541": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155081543": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155080377": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155177645": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155079957": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155079960": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155079959": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155079958": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155081075": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155081076": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155081060": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155178341": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178345": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178349": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155178358": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155178355": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178346": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155178348": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155178350": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155178351": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155079560": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155079564": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155079562": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155178327": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155079555": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155079554": {
+        "type": "SELECTION",
+        "dataFrom": "rebounds"
+      },
+      "734.155080044": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155080045": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155178331": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178329": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155178328": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155178333": {
+        "type": "MARKET",
+        "current": 6
+      },
+      "734.155178334": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155178330": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155178332": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155079569": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155178337": {
+        "type": "MARKET",
+        "current": 11
+      },
+      "734.155178340": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155079565": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155178338": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155080041": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155080040": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155178342": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155080043": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178347": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155080039": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155178352": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155079559": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155178344": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155080042": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155079557": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      },
+      "734.155079563": {
+        "type": "SELECTION",
+        "dataFrom": "points"
+      },
+      "734.155178314": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155178315": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178312": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155178323": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178326": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178322": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178320": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178317": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155178324": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155178318": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155178321": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155176958": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155176959": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155176957": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155178388": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155178387": {
+        "type": "MARKET",
+        "current": 8
+      },
+      "734.155178390": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178361": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178367": {
+        "type": "MARKET",
+        "current": 7
+      },
+      "734.155178378": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155178379": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155178375": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155178376": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155178371": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178373": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155178372": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178383": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155178364": {
+        "type": "MARKET",
+        "current": 9
+      },
+      "734.155178370": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178385": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178381": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178386": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155178374": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155178368": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178380": {
+        "type": "MARKET",
+        "current": 3
+      },
+      "734.155116473": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155116472": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155178384": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155178360": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178359": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178363": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155178357": {
+        "type": "MARKET",
+        "current": 4
+      },
+      "734.155178365": {
+        "type": "MARKET",
+        "current": 5
+      },
+      "734.155178356": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155180054": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155180057": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155079543": {
+        "type": "SELECTION",
+        "dataFrom": "assists"
+      },
+      "734.155180527": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155180524": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155180526": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155180529": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155180528": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155180960": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155180958": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155181047": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155181118": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155181115": {
+        "type": "MARKET",
+        "current": 1
+      },
+      "734.155181124": {
+        "type": "MARKET",
+        "current": 2
+      },
+      "734.155182018": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155182019": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155182022": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155182023": {
+        "type": "MARKET",
+        "current": 0
+      },
+      "734.155079517": {
+        "type": "SELECTION",
+        "dataFrom": "three_points_made"
+      }
+    },
+    "selections": {
+      "13323010": {
+        "rebounds": 0,
+        "points": 0
+      },
+      "17971698": {
+        "steals": 0,
+        "rebounds": 0,
+        "points": 0
+      },
+      "18970806": {
+        "blocks": 0,
+        "steals": 0,
+        "rebounds": 3,
+        "assists": 4,
+        "points": 4,
+        "three_points_made": 0
+      },
+      "26969962": {
+        "steals": 0,
+        "rebounds": 0,
+        "assists": 0,
+        "three_points_made": 0,
+        "points": 0
+      },
+      "27379291": {
+        "blocks": 0,
+        "rebounds": 1,
+        "points": 4,
+        "assists": 0
+      },
+      "27614550": {
+        "steals": 1,
+        "rebounds": 1,
+        "three_points_made": 2,
+        "points": 8
+      },
+      "36981591": {
+        "steals": 0,
+        "rebounds": 1,
+        "assists": 1,
+        "three_points_made": 0,
+        "points": 4
+      },
+      "38178661": {
+        "rebounds": 0,
+        "three_points_made": 0,
+        "points": 0
+      },
+      "41402682": {
+        "blocks": 0,
+        "rebounds": 3,
+        "points": 2,
+        "three_points_made": 0,
+        "assists": 0
+      },
+      "41472490": {
+        "blocks": 0,
+        "rebounds": 1,
+        "points": 1,
+        "three_points_made": 0,
+        "assists": 0
+      },
+      "41472491": {
+        "blocks": 0,
+        "steals": 0,
+        "rebounds": 0,
+        "assists": 0,
+        "points": 0,
+        "three_points_made": 0
+      },
+      "41844172": {
+        "rebounds": 0,
+        "three_points_made": 0,
+        "points": 0
+      },
+      "43526394": {
+        "rebounds": 0,
+        "assists": 0,
+        "points": 0
+      },
+      "49763856": {
+        "steals": 0,
+        "rebounds": 1,
+        "assists": 1,
+        "three_points_made": 0,
+        "points": 2
+      },
+      "50343315": {
+        "steals": 1,
+        "rebounds": 1,
+        "points": 0,
+        "three_points_made": 0,
+        "assists": 1
+      },
+      "50426351": {
+        "rebounds": 0,
+        "points": 0,
+        "three_points_made": 0
+      },
+      "84927860": {
+        "rebounds": 0,
+        "points": 0
+      }
+    }
+  }
+]

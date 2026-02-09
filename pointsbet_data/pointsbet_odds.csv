@@ -1,0 +1,11 @@
+Sport,Game_Date,Event,BetType,HomeTeam,HomeOdds,AwayTeam,AwayOdds,Is_Live,Fetched_At,Url
+NBA,2026-02-08T22:24:12,Detroit Pistons vs Charlotte Hornets,Moneyline,Charlotte Hornets,120,Detroit Pistons,-145,False,2026-02-08T22:24:12,
+NBA,2026-02-08T22:24:12,Chicago Bulls vs Brooklyn Nets,Moneyline,Brooklyn Nets,145,Chicago Bulls,-175,False,2026-02-08T22:24:12,
+NBA,2026-02-08T22:24:12,Utah Jazz vs Miami Heat,Moneyline,Miami Heat,-350,Utah Jazz,260,False,2026-02-08T22:24:12,
+NBA,2026-02-08T22:24:12,Milwaukee Bucks vs Orlando Magic,Moneyline,Orlando Magic,-400,Milwaukee Bucks,310,False,2026-02-08T22:24:12,
+NBA,2026-02-08T22:24:13,Sacramento Kings vs New Orleans Pelicans,Moneyline,New Orleans Pelicans,-250,Sacramento Kings,200,False,2026-02-08T22:24:13,
+NBA,2026-02-08T22:24:13,Atlanta Hawks vs Minnesota Timberwolves,Moneyline,Minnesota Timberwolves,-260,Atlanta Hawks,210,False,2026-02-08T22:24:13,
+NBA,2026-02-08T22:24:13,Cleveland Cavaliers vs Denver Nuggets,Moneyline,Denver Nuggets,-105,Cleveland Cavaliers,-115,False,2026-02-08T22:24:13,
+NBA,2026-02-08T22:24:13,Philadelphia 76ers vs Portland Trail Blazers,Moneyline,Portland Trail Blazers,140,Philadelphia 76ers,-170,False,2026-02-08T22:24:13,
+NBA,2026-02-08T22:24:14,Memphis Grizzlies vs Golden State Warriors,Moneyline,Golden State Warriors,-290,Memphis Grizzlies,230,False,2026-02-08T22:24:14,
+NBA,2026-02-08T22:24:14,Oklahoma City Thunder vs Los Angeles Lakers,Moneyline,Los Angeles Lakers,185,Oklahoma City Thunder,-225,False,2026-02-08T22:24:14,

@@ -1,0 +1,280 @@
+dk-betslip-error-banner is-collapsed
+_3pENvBvsk1DwxAzG0gyJ5 _1VlwRl44NlWYr383AoFM8T
+sportsbook-wrapper__footer has-subfooter has-betslip
+company-links footer-section
+dkcss-113j9gb
+dk-betslip-confirm-clear-all__confirm-button
+dkcss-1lnetpm
+dk-betslip-settings__header-text
+dk-betslip-error-banner__wrapper
+legal-concise
+sportsbook-navigation-item-title sportsbook-navigation-item-title--view-all
+_3uXomIZtrKX78Cr9aDErYQ _3L9VeA3VaMhp-ANtbk7eAS
+cms-market-selector-content
+sportsbook-expandable-shell__header sportsbook-expandable-shell__header--isExpanded
+content-section__title
+tab-switcher-sub-tab tab-switcher-sub-tab--active 
+address-title
+_1TduVX6YcBFqPCFDGAPagW
+content-sports-hierarchy__header
+dk-betslip-content__wrapper instant
+sportsbook-expandable-shell__body sportsbook-expandable-shell__open
+cb-market__label-clickable-content
+sportsbook-betslip-accordion__accordion-header
+content-sports-hierarchy-teams__team
+tab-switcher-tab tab-switcher-tab--active 
+content-sports-hierarchy
+cb-side-column__right cb-side-column__right--vertical
+cb-market__button-points
+company-name
+contentstack-snippet__description
+cookie-preferences
+sportsbook-navigation-item-link sportsbook-navigation-item-link--league active
+sportsbook-betslip-accordion__wrapper
+dk-betslip-empty-state__title
+cb-market__template-parlay-header cb-market__template--4-columns
+dk-betslip-header__bubble
+_2MrxXOIDkmrrorIXcEWKvm
+dkcss-1gnvibk
+content-sports-hierarchy-teams
+playspan-footer
+dkcss-136qoup
+sports-links footer-section
+dkcss-m4vec2
+logo
+RGL
+content-sports-hierarchy__level-wrapper content-sports-hierarchy--level-2
+_2RlXtlsro96IQFrotQUkBz sportsbook
+cb-market__label-team-wrapper cb-market__label-team-wrapper--col
+right
+cb-market__label cb-market__label-parlay cb-market__label-text-left cb-market__label-row
+dk-betslip-settings
+mini-social
+legal-logos
+_1KWSspyN2SECCoKrILm9OW _1VlwRl44NlWYr383AoFM8T _3K6aNsp88VvlXJp7W7A1dD
+social
+_3ojW44JA-W0H7SJIdB11E6
+dk-betslip-confirm-clear-all__confirm-wrapper
+_I05hT1yC_udP92q2DeHW
+dk-betslip-header
+_3nMeW5k5GMLacBKVeO3CBH _1VlwRl44NlWYr383AoFM8T
+dk-betslip-settings__section-content-option-subtext
+Pp5UltQ95DFVCfF84Ix7s _2f6r3eskFwnX5q9Oz3v9zC
+more-arrow-down
+content-section
+sub-footer
+sportsbook-subnav__links
+tab-switcher-sub-tabs-wrapper-inner
+sport-pane__sport-elem__subteam sport-pane__sport-elem__subteam--noicon
+dk-betslip-settings__header-back-icon
+_2lHJNPoQERXG49DespbUkS _1VlwRl44NlWYr383AoFM8T
+_3ZErrQVpabDbQfSIzGMy4h sportsbook
+tab-switcher-ui-tabswitcher__tabs-wrapper-child
+cb-event-cell__time
+_1XOGKtN5VetSMvzlfFeLUx _1VlwRl44NlWYr383AoFM8T
+sportsbook-navigation-item sportsbook-navigation-item--popular
+_1xM16GAIMwb-SEJdkHMnbW _1VlwRl44NlWYr383AoFM8T
+tab-switcher-sub-tabs-wrapper
+_3xruvM4QRoJxTyFtZc3qCX _33_b3l6HAaMUXRDRK5aDki _1fIp5SE09pl_XC_HD_71RZ _2sJCqvnPMUrlF0XsqGQ8Qz FQLvVdfGrnODAkjK7T6l0
+cb-event-cell__clock
+BVeIVPV4e952bkbgEIAe1
+sportsbook-navigation-item-link sportsbook-navigation-items--access sportsbook-navigation-item-title--league
+dkcss-17gthpt
+main-footer
+social-icons
+cms-market-selector-static__event-wrapper
+sportsbook__betslip is-empty-betslip
+flag
+cb-market__button-text-container
+sportsbook-wrapper sportsbook-wrapper--left-menu-enabled
+event-nav-link
+cms-strapline-view
+contentstack-snippet__image
+_1UvxcAmT3yvyNu8djeiHef
+cms-zone
+cb-static-parlay__wrapper
+_5wezbAvqTOgd0zoNWjpTh
+sportsbook-navigation-item-link sportsbook-navigation-item-link--view-all
+dk-betslip-error-banner__icon-warning
+dkcss-19p1vz5
+_3WoL8h6sC7hjJk2D_eMNnU
+sportsbook-navigation-items-list
+dk-betslip-shell is-empty-betslip
+sportsbook-subnav
+sportsbook-league-page dkbetslip
+cb-market__scoreboard-team-score
+dkcss-16nleeo
+sportsbook-wrapper__betslip-container
+cb-market__label-team-content-wrapper
+dkcss-2kp31t
+_3L1KCQgunbUHlCPPJ3VIez _1VlwRl44NlWYr383AoFM8T
+contentstack-snippet__title
+sportsbook-breadcrumb__end
+dk-betslip-settings__header
+sportsbook-expandable-shell__wrapper
+Cr8mgxCj7ocnonz8KOlRQ
+cb-static-parlay__event-wrapper
+ReactModalPortal
+tab-switcher-tab-indicator
+cb-side-column__left
+cb-event-link__text
+cb-event-cell__status-wrapper
+cb-static-parlay__header-title
+dkcss-eehmsu
+_1nwBP9Aq28YzLcoLeV4hQY
+dk-betslip-header__animation-clear-all-wrapper
+social-link youtube
+sportsbook-betslip-accordion__children-wrapper
+sportsbook-navigation-item sportsbook-navigation-item--sport
+ON
+pyQ1iorgQrXA_F8D1g0AT NlEdF09M4JfW5MF4pPgvC
+_I05hT1yC_udP92q2DeHW _1VlwRl44NlWYr383AoFM8T
+cb-market-middle-term-separator
+dkcss-1581bxq
+contentstack-snippet__publish_date
+dk-betslip-confirm-clear-all__cancel-wrapper
+sportsbook-expandable-shell__header sportsbook-expandable-shell__header--isCollapsed
+dkcss-1dvxw9i
+sportsbook-generic-accordion__wrapper sportsbook-accordion__wrapper expanded
+sportsbook-navigation-item sportsbook-navigation-item--view-all
+_2wSslq-xNnVrr2XIcDRWha _1VlwRl44NlWYr383AoFM8T
+dkcss-1erjc3r
+cms-container
+sportsbook-league-page__body
+sportsbook-navigation-item sportsbook-navigation-item--league
+cms-promo-inline-carousel-view
+left
+dkcss-zfwiwa
+cb-market__template cb-market__template--2-columns
+cb-title__simple-title 
+cb-market__button-odds
+sportsbook-subnav__responsive-more-nav__links-wrapper
+locations footer-section
+dk-betslip-confirm-clear-all__buttons
+dk-betslip-settings__section-content-option-text
+dk-betslip-shell__container
+_1KWSspyN2SECCoKrILm9OW _1VlwRl44NlWYr383AoFM8T
+dkcss-1c0k0w6
+cb-market__template cb-market__template--1-column
+sportsbook-betslip__wrapper
+social-link twitter
+dkcss-dwyl29
+dk-betslip-header__confirm-clear-all-wrapper
+sportsbook-accordion__children-wrapper
+sportsbook-generic-accordion__accordion-arrow sportsbook-accordion__accordion
+contentstack-snippet__wrapper
+sportsbook-navigation-item-title sportsbook-navigation-item-title--league
+sportsbook-subnav__responsive-more-nav
+contentstack-snippet__text
+dk-betslip-error-banner__icon-ex
+sportsbook-navigation-item-title-text
+dkcss-bd4tuh
+notifications__wrapper
+_3NdR8n8zzUB6ASbaumA3z-
+dkcss-8pcddg
+tab-switcher-tabs-wrapper
+content-section__wrapper
+dk-betslip-empty-state__text
+dkcss-gpuxqt
+sportsbook-footer
+_1Jhiw4P3CllxKuJyvrE-sW _1VlwRl44NlWYr383AoFM8T
+cb-market-cells-separator
+cb-odds-update-arrow
+logos
+sportsbook-subnav__more-toggle
+cb-market__label-wrapper
+legal footer-section
+cb-market__button-title
+dk-betslip-header__title
+sportsbook-breadcrumb
+sportsbook-wrapper__body
+sportsbook-navigation-items-list sportsbook-navigation-items-list--league 
+cb-event-cell__period
+_3x7MG3QJnQL3yPeJ5LK35G
+footer-section-double
+cb-market__button cb-market__button--regular
+_1KWSspyN2SECCoKrILm9OW
+tab-switcher-sub-tab  
+dk-betslip-settings__section-content-option-wrapper
+sportsbook-navigation-item sportsbook-navigation-item--league sportsbook-navigation-item--isSelected
+sportsbook-generic-accordion__accordion sportsbook-accordion__accordion
+sportsbook-sport-navigation
+social-feed-privacy-logo-discover
+_1Si-XEuupk4yc984lfnT1L
+dk-betslip__accordion-wrapper-inner
+tab-switcher-sub-tabs
+dkcss-gum9rx
+jFIgIIO0Acc5XDRaAbDoU
+sportsbook-subnav__link
+cms-market-selector-section-wrapper
+cs-rich-text-wrapper
+sportsbook-generic-accordion__wrapper sportsbook-accordion__wrapper collapsed
+tab-switcher-sub-tab-child
+cb-market__label--truncate-strings
+cb-market__label-team-content-wrapper cb-market__label-team-content-wrapper--with-score
+cb-event-cell__status
+dk-betslip-header__right-content
+_2_tJZhRKFuEK5Z1SwDf5Gh
+dkcss-1b36as1
+sportsbook-navigation-item-title
+_3Z8KEK4IxEshOuwEB3V4-G _1VlwRl44NlWYr383AoFM8T
+cb__sgp-badge-icon-title 
+lockup footer-section
+sportsbook-wrapper__betslip-column
+tab-switcher-tabs-separator
+cb-static-parlay__content--inner
+cb-title__wrapper--parlay
+cb-market__label-team-logo
+DKIG
+_1vBWmhqdp7mZ7z8aG8rjA3 _2aRi6t9BQP8x10h3wQCMoM _1wp_cXoNFtZ0hH8qdtEl57
+social-link instagram
+betting-links footer-section
+dk-betslip-settings__section-content-option-selected
+dkcss-zfwiwa dkaw-disabled
+dk-betslip-settings__section-content
+dk-betslip-empty-state__wrapper is-empty
+dk-betslip-header__left-content
+consent-bar
+cb-event-cell__link-wrapper
+_3bJMZXld_W7uKa4OcN7IwQ
+dk-betslip-header__wrapper
+sportsbook-subnav__links-wrapper
+sportsbook-navigation-item sportsbook-navigation-item--with-icon
+dk-betslip-settings__section
+dk-betslip-error-banner__text
+dk-betslip-header__info
+cb-market__label-team-logo-wrapper
+social-link facebook
+tab-switcher-tabs
+dk-betslip-confirm-clear-all__wrapper
+content-sports-hierarchy__level-wrapper content-sports-hierarchy--level-1
+location
+dk-betslip-shell__wrapper
+WIMc-OHFyeuVmsNZj2saa sportsbook
+content-section contentstack-snippets-panel
+dk-betslip-settings__section-subheader
+title
+tab-switcher-tab  
+columns-wrap
+cb-market__label cb-market__label--text-center
+playspan-timings
+tab-switcher-tabs-wrapper-inner
+dk-betslip-settings__section-content-option
+cb-market__label-inner cb-market__label-inner--parlay
+cb-event-cell__start-time
+sportsbook-navigation-item-link sportsbook-navigation-item-link--league
+sportsbook-navigation-items-list sportsbook-navigation-items-list--league sportsbook-navigation-items-list--popular
+contentstack-snippet__bottom_row
+_20ZIT9nLRqQ6R4ofBt3uIb
+_1nxCW4ighPiJDt-g40O3YG _2pVO0JxVNcWniHtSMjgZgf
+_1VlwRl44NlWYr383AoFM8T
+site-nav-list
+sportsbook-expandable-shell__body sportsbook-expandable-shell__hidden
+sportsbook-league-page__header
+sportsbook-navitation-item-title-text
+dkcss-17wjjf8
+tab-switcher-side-arrow tab-switcher-side-arrow--right
+cb-market__button cb-market__button--regular odds-update-indicator
+cms-tabs-container-view
+dk-message-toast__container
+dk-betslip-confirm-clear-all__cancel-button

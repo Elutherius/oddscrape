@@ -1,0 +1,11 @@
+Sport,Game_Date,Event,BetType,HomeTeam,HomeOdds,AwayTeam,AwayOdds,Is_Live,Fetched_At
+NBA,2026-02-08,DET Pistons vs CHA Hornets,Moneyline,CHA Hornets,120,DET Pistons,-142,False,2026-02-08T19:27:09.798479
+NBA,2026-02-08,CHI Bulls vs BKN Nets,Moneyline,BKN Nets,130,CHI Bulls,-155,False,2026-02-08T19:27:09.798479
+NBA,2026-02-08,UTA Jazz vs MIA Heat,Moneyline,MIA Heat,-340,UTA Jazz,270,False,2026-02-08T19:27:09.798479
+NBA,2026-02-08,MIL Bucks vs ORL Magic,Moneyline,ORL Magic,-395,MIL Bucks,310,False,2026-02-08T19:27:09.798479
+NBA,2026-02-08,ATL Hawks vs MIN Timberwolves,Moneyline,MIN Timberwolves,-258,ATL Hawks,210,False,2026-02-08T19:27:09.798479
+NBA,2026-02-08,SAC Kings vs NO Pelicans,Moneyline,NO Pelicans,-218,SAC Kings,180,False,2026-02-08T19:27:09.798479
+NBA,2026-02-08,CLE Cavaliers vs DEN Nuggets,Moneyline,DEN Nuggets,-105,CLE Cavaliers,-115,False,2026-02-08T19:27:09.798479
+NBA,2026-02-08,MEM Grizzlies vs GS Warriors,Moneyline,GS Warriors,-290,MEM Grizzlies,235,False,2026-02-08T19:27:09.798479
+NBA,2026-02-08,OKC Thunder vs LA Lakers,Moneyline,LA Lakers,142,OKC Thunder,-170,False,2026-02-08T19:27:09.798479
+NBA,2026-02-08,PHI 76ers vs POR Trail Blazers,Moneyline,POR Trail Blazers,110,PHI 76ers,-130,False,2026-02-08T19:27:09.798479

@@ -1,0 +1,124 @@
+{
+  "promoPlacements": [
+    {
+      "placementId": "SPORTSBOOK_CAROUSEL_NBA",
+      "promotions": [
+        {
+          "promoCode": "RAF010726STAT",
+          "name": "Invite your friends to join FanDuel and you\u2019ll get Bonus Bets after they place and settle their first bet!",
+          "title": "Refer a Friend and Get a Bonus",
+          "callToAction": {
+            "url": "https://sportsbook.fanduel.com/refer",
+            "text": "Invite friends",
+            "action": "REDIRECT",
+            "redirectOpenStrategy": "PARENT"
+          },
+          "customerPromotionState": {
+            "eligibility": {
+              "canOptIn": false,
+              "canConsent": false,
+              "eligible": true
+            },
+            "optInState": "NOT_OPTED_IN",
+            "hasAccepted": false,
+            "claimsLeft": 1,
+            "rewardDefinition": {
+              "variant": "UNSUPPORTED_REWARD"
+            },
+            "groupedSteps": {
+              "incomplete": [],
+              "completed": []
+            }
+          },
+          "imageEntities": {
+            "banner": {
+              "url@1x": "https://d1m565i184w2i9.cloudfront.net/cpp/fd/2026/1/28/2026-01-28_21-59-46_1400x400.jpg",
+              "alt": "Invite your friends to join FanDuel and you\u2019ll get Bonus Bets after they place and settle their first bet!",
+              "width": 700,
+              "height": 200
+            },
+            "square": {
+              "url@1x": "https://d1m565i184w2i9.cloudfront.net/cpp/fd/2026/1/28/2026-01-28_21-59-55_600x300.jpg",
+              "alt": "Invite your friends to join FanDuel and you\u2019ll get Bonus Bets after they place and settle their first bet!",
+              "width": 150,
+              "height": 75
+            },
+            "carousel": {
+              "url@1x": "https://d1m565i184w2i9.cloudfront.net/cpp/fd/2026/1/28/2026-01-28_22-00-08_312x110.jpg",
+              "url@2x": "https://d1m565i184w2i9.cloudfront.net/cpp/fd/2026/1/28/2026-01-28_22-00-07_624x220.jpg",
+              "alt": "Invite your friends to join FanDuel and you\u2019ll get Bonus Bets after they place and settle their first bet!",
+              "width": 312,
+              "height": 110
+            }
+          },
+          "showTimeLeft": false,
+          "combinedEndDate": "2026-12-31T15:59:00.000Z",
+          "isFdProPromotion": false,
+          "isGenerosityGamesPromotion": false,
+          "isEndOfYearWrappedPromotion": false,
+          "products": [
+            "SPORTSBOOK"
+          ]
+        },
+        {
+          "promoCode": "BETPROTECTEDU1",
+          "name": "If you place a pre-live NBA player prop wager & your player exits the game in the First Quarter & does not return, you will be refunded your stake in Bonus Bets!",
+          "title": "Bet Protect",
+          "callToAction": {
+            "url": "https://sportsbook.fanduel.com/",
+            "text": "Bet now",
+            "action": "REDIRECT",
+            "redirectOpenStrategy": "PARENT"
+          },
+          "customerPromotionState": {
+            "eligibility": {
+              "canOptIn": false,
+              "canConsent": false,
+              "eligible": true
+            },
+            "optInState": "NOT_OPTED_IN",
+            "hasAccepted": false,
+            "claimsLeft": 1,
+            "rewardDefinition": {
+              "variant": "UNSUPPORTED_REWARD"
+            },
+            "groupedSteps": {
+              "incomplete": [],
+              "completed": []
+            }
+          },
+          "imageEntities": {
+            "banner": {
+              "url@1x": "https://d1m565i184w2i9.cloudfront.net/cpp/fd/2026/1/8/2026-01-08_15-28-13_1400x400.jpg",
+              "alt": "If you place a pre-live NBA player prop wager & your player exits the game in the First Quarter & does not return, you will be refunded your stake in Bonus Bets!",
+              "width": 700,
+              "height": 200
+            },
+            "square": {
+              "url@1x": "https://d1m565i184w2i9.cloudfront.net/cpp/fd/2026/1/8/2026-01-08_15-28-19_600x300.jpg",
+              "alt": "If you place a pre-live NBA player prop wager & your player exits the game in the First Quarter & does not return, you will be refunded your stake in Bonus Bets!",
+              "width": 150,
+              "height": 75
+            },
+            "carousel": {
+              "url@1x": "https://d1m565i184w2i9.cloudfront.net/cpp/fd/2026/1/8/2026-01-08_15-28-24_312x110.jpg",
+              "url@2x": "https://d1m565i184w2i9.cloudfront.net/cpp/fd/2026/1/8/2026-01-08_15-28-24_624x220.jpg",
+              "alt": "If you place a pre-live NBA player prop wager & your player exits the game in the First Quarter & does not return, you will be refunded your stake in Bonus Bets!",
+              "width": 312,
+              "height": 110
+            }
+          },
+          "showTimeLeft": false,
+          "combinedEndDate": "2026-04-13T06:00:00.000Z",
+          "isFdProPromotion": false,
+          "isGenerosityGamesPromotion": false,
+          "isEndOfYearWrappedPromotion": false,
+          "products": [
+            "SPORTSBOOK"
+          ]
+        }
+      ],
+      "totalPromotions": 2
+    }
+  ]
+}
